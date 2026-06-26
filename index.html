@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACHEAMPONG PRINCE NANA KWAME | Full-Stack Developer</title>
+  <meta name="description" content="Premium futuristic full-stack developer portfolio website by ACHEAMPONG PRINCE NANA KWAME (BILLY'S ITECH GH)." />
+  <meta name="theme-color" content="#0F172A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ACHEAMPONG PRINCE NANA KWAME" />
+  <meta property="og:description" content="Full-Stack Developer • Software Engineer • AI Engineer" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__ring"></div>
+    <p class="loader__text">Initializing experience…</p>
+  </div>
+
+  <!-- Background FX -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <span class="orb orb--3"></span>
+  </div>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Header / Nav -->
+  <header class="header" role="banner">
+    <nav class="nav">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand__mark" aria-hidden="true"></></span>
+        <span class="brand__name">BILLY'S ITECH GH</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a class="nav__link" href="#home" data-nav="home">Home</a></li>
+        <li><a class="nav__link" href="#about" data-nav="about">About</a></li>
+        <li><a class="nav__link" href="#skills" data-nav="skills">Skills</a></li>
+        <li><a class="nav__link" href="#services" data-nav="services">Services</a></li>
+        <li><a class="nav__link" href="#projects" data-nav="projects">Projects</a></li>
+        <li><a class="nav__link" href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark or light mode">
+          <span class="icon-btn__icon" aria-hidden="true">☾</span>
+          <span class="icon-btn__label">Theme</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="section hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">{ Building futuristic digital solutions }</p>
+          <h1 class="hero__title">
+            <span class="muted">Hello, I'm</span><br />
+            <span class="gradient-text">ACHEAMPONG PRINCE NANA KWAME</span>
+          </h1>
+
+          <div class="hero__typing" aria-label="Professional roles">
+            <span class="hero__typing-label">I am a</span>
+            <span class="typing" id="typingText">
+              Full-Stack Developer
+            </span>
+          </div>
+
+          <p class="hero__intro">
+            I am a passionate Full-Stack Developer and aspiring AI Engineer dedicated to building innovative digital solutions that solve real-world problems. I continuously learn new technologies and transform ideas into impactful software products.
+          </p>
+
+          <div class="hero__cta reveal" style="--reveal-delay: 120ms">
+            <a class="btn btn--primary" href="#contact" id="hireMeLink">Hire Me</a>
+            <a class="btn btn--ghost" href="#projects">View Projects</a>
+          </div>
+
+          <div class="hero__social reveal" style="--reveal-delay: 180ms">
+            <a class="social" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a class="social" href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+            <a class="social" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+            <a class="social" href="mailto:princeacheampong105@gmail.com" aria-label="Email">Email</a>
+            <a class="social" href="https://wa.me/233592956873" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero__media reveal" style="--reveal-delay: 80ms">
+          <div class="profile-card">
+            <div class="profile-card__frame">
+              <img class="profile-card__img" src="images/profile.png" alt="Profile of ACHEAMPONG PRINCE NANA KWAME" loading="eager" />
+            </div>
+            <div class="profile-card__meta">
+              <div class="meta-row">
+                <span class="meta-row__dot" aria-hidden="true"></span>
+                <span class="meta-row__text">Accra, Ghana</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-row__dot meta-row__dot--gold" aria-hidden="true"></span>
+                <span class="meta-row__text">Available for projects</span>
+              </div>
+              <div class="meta-row meta-row--kbd">
+                <span class="kbd" aria-hidden="true">K</span>
+                <span class="meta-row__text">Tech-focused • Performance-driven</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-strip" aria-label="Quick highlights">
+            <div class="stat-strip__item">
+              <div class="stat-strip__num">2025+</div>
+              <div class="stat-strip__label">Continuous learning</div>
+            </div>
+            <div class="stat-strip__item">
+              <div class="stat-strip__num">Full-Stack</div>
+              <div class="stat-strip__label">End-to-end delivery</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">About</h2>
+          <p class="section-subtitle">Self-driven growth • Real-world impact</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card glass reveal">
+            <h3 class="h3">Professional Biography</h3>
+            <p class="p">
+              ACHEAMPONG PRINCE NANA KWAME is a self-driven and ambitious software developer from Ghana. After completing Senior High School in 2025, financial challenges prevented immediate university enrollment. Instead of giving up, he chose the path of self-education through online learning and continuous practice.
+              <br /><br />
+              He believes technology can solve many of humanity's biggest challenges and is passionate about software engineering, artificial intelligence, entrepreneurship, and innovation. His goal is to become a world-class software engineer and build technology companies that create meaningful impact across Africa and beyond.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card glass reveal">
+              <div class="stat-card__icon" aria-hidden="true">⚡</div>
+              <div class="stat-card__num">40+</div>
+              <div class="stat-card__label">Projects Built</div>
+            </div>
+            <div class="stat-card glass reveal" style="--reveal-delay: 60ms">
+              <div class="stat-card__icon" aria-hidden="true">🧠</div>
+              <div class="stat-card__num">10+</div>
+              <div class="stat-card__label">Technologies Learning</div>
+            </div>
+            <div class="stat-card glass reveal" style="--reveal-delay: 120ms">
+              <div class="stat-card__icon" aria-hidden="true">∞</div>
+              <div class="stat-card__num">Since 2025</div>
+              <div class="stat-card__label">Continuous Learning</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">Skills</h2>
+          <p class="section-subtitle">Tools, languages, and future-ready capabilities</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-category glass reveal">
+            <h3 class="h3">Frontend</h3>
+            <div class="skill-list">
+              <span class="skill">HTML5</span>
+              <span class="skill">CSS3</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">React</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 60ms">
+            <h3 class="h3">Backend</h3>
+            <div class="skill-list">
+              <span class="skill">Python</span>
+              <span class="skill">Node.js</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 120ms">
+            <h3 class="h3">Programming Languages</h3>
+            <div class="skill-list">
+              <span class="skill">C</span>
+              <span class="skill">C++</span>
+              <span class="skill">C#</span>
+              <span class="skill">Java</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 180ms">
+            <h3 class="h3">Mobile</h3>
+            <div class="skill-list">
+              <span class="skill">Flutter</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 240ms">
+            <h3 class="h3">Database</h3>
+            <div class="skill-list">
+              <span class="skill">SQL</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 300ms">
+            <h3 class="h3">Tools</h3>
+            <div class="skill-list">
+              <span class="skill">Git</span>
+              <span class="skill">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skills-category glass reveal" style="--reveal-delay: 360ms">
+            <h3 class="h3">Future Technologies</h3>
+            <div class="skill-list">
+              <span class="skill">Artificial Intelligence</span>
+              <span class="skill">Machine Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">Services</h2>
+          <p class="section-subtitle">Premium delivery • Clean code • Reliable outcomes</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass reveal">
+            <h3 class="h3">Full-Stack Development</h3>
+            <p class="p">End-to-end web applications with solid architecture and smooth UX.</p>
+          </article>
+          <article class="service-card glass reveal" style="--reveal-delay: 60ms">
+            <h3 class="h3">Frontend Development</h3>
+            <p class="p">High-performance interfaces with modern UI/UX and responsive layouts.</p>
+          </article>
+          <article class="service-card glass reveal" style="--reveal-delay: 120ms">
+            <h3 class="h3">Website Development</h3>
+            <p class="p">Beautiful, fast, SEO-friendly websites built for real users.</p>
+          </article>
+          <article class="service-card glass reveal" style="--reveal-delay: 180ms">
+            <h3 class="h3">Responsive Web Design</h3>
+            <p class="p">Mobile-first design systems that adapt seamlessly to every screen.</p>
+          </article>
+          <article class="service-card glass reveal" style="--reveal-delay: 240ms">
+            <h3 class="h3">IT Support Technician</h3>
+            <p class="p">Troubleshooting, setup, and reliable support for your devices and stack.</p>
+          </article>
+          <article class="service-card glass reveal" style="--reveal-delay: 300ms">
+            <h3 class="h3">API Integration</h3>
+            <p class="p">Integrate third-party services and build secure, scalable APIs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">Projects</h2>
+          <p class="section-subtitle">Selected work • Designed to solve practical problems</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass reveal">
+            <div class="project-card__top">
+              <h3 class="h3">BSkillBridge</h3>
+              <span class="badge">Screenshot Available</span>
+            </div>
+
+            <div class="project-card__shot" role="img" aria-label="BSkillBridge screenshot">
+              <img src="images/bskillbridge.png" alt="BSkillBridge project screenshot" loading="lazy" />
+            </div>
+
+            <p class="p">A platform designed to connect skilled individuals with opportunities, enabling users to showcase their talents and access employment opportunities.</p>
+
+            <div class="project-card__tech">
+              <h4 class="h4">Technologies Used</h4>
+              <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">Python</span>
+              </div>
+            </div>
+
+            <div class="project-card__actions">
+              <a class="btn btn--small btn--ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn--small btn--primary" href="#" onclick="return false;">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" style="--reveal-delay: 80ms">
+            <div class="project-card__top">
+              <h3 class="h3">YogoChill</h3>
+              <span class="badge">Screenshot Available</span>
+            </div>
+
+            <div class="project-card__shot" role="img" aria-label="YogoChill screenshot">
+              <img src="images/yogochill.png" alt="YogoChill project screenshot" loading="lazy" />
+            </div>
+
+            <p class="p">A modern frozen yogurt business website featuring product showcase, branding, and online customer engagement.</p>
+
+            <div class="project-card__tech">
+              <h4 class="h4">Technologies Used</h4>
+              <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-card__actions">
+              <a class="btn btn--small btn--ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn--small btn--primary" href="#" onclick="return false;">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">Contact</h2>
+          <p class="section-subtitle">Let’s build something impactful</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-card glass reveal">
+              <div class="contact-card__icon" aria-hidden="true">✉️</div>
+              <div>
+                <div class="contact-card__label">Email</div>
+                <a class="contact-card__value" href="mailto:princeacheampong105@gmail.com">princeacheampong105@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass reveal" style="--reveal-delay: 60ms">
+              <div class="contact-card__icon" aria-hidden="true">📞</div>
+              <div>
+                <div class="contact-card__label">Phone Number</div>
+                <a class="contact-card__value" href="tel:+233592956873">+233 592 956 873</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass reveal" style="--reveal-delay: 120ms">
+              <div class="contact-card__icon" aria-hidden="true">💬</div>
+              <div>
+                <div class="contact-card__label">WhatsApp</div>
+                <a class="contact-card__value" href="https://wa.me/233592956873" target="_blank" rel="noopener">wa.me/233592956873</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass reveal" style="--reveal-delay: 180ms">
+              <div class="contact-card__icon" aria-hidden="true">📍</div>
+              <div>
+                <div class="contact-card__label">Location</div>
+                <div class="contact-card__value">Accra, Ghana</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form glass reveal" style="--reveal-delay: 80ms">
+            <h3 class="h3">Send a Message</h3>
+            <p class="p muted">This form is a demo—messages are not sent automatically. You can still contact me via WhatsApp/email.</p>
+
+            <form id="contactForm">
+              <label class="field">
+                <span class="field__label">Your Name</span>
+                <input name="name" autocomplete="name" placeholder="e.g., John Doe" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input name="email" type="email" autocomplete="email" placeholder="e.g., johndoe@email.com" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Message</span>
+                <textarea name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit">Submit</button>
+                <button class="btn btn--ghost" type="button" id="whatsAppFormBtn">WhatsApp</button>
+              </div>
+
+              <div class="form-hint" id="formHint" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">BILLY'S ITECH GH</div>
+        <div class="footer__copy">© <span id="year"></span> ACHEAMPONG PRINCE NANA KWAME. All rights reserved.</div>
+      </div>
+      <div class="footer__right">
+        <a class="footer__link" href="#home">Home</a>
+        <a class="footer__link" href="#projects">Projects</a>
+        <a class="footer__link" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
